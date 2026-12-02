@@ -1,2 +1,2 @@
 # ecored-oracle
-Código Base p
+Código Base taller 
